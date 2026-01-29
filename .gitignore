@@ -1,0 +1,29 @@
+# Python internals
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# Environment Variables (Keep secrets safe)
+.env
+
+# Database (Local SQLite files)
+*.db
+*.sqlite3
+*.sqlite
+
+# IDE and Editor settings
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Distribution / Build
+dist/
+build/
+*.egg-info/
